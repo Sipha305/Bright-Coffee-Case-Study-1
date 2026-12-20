@@ -11,8 +11,15 @@ The business has recently appointed a new CEO whose mission is to grow the compa
 6. Hell's Kitchen has the highest revenue among the three stores.
 7. June is the strongest month, while January is the weakest.
    
-### 📝 Recommendations to Boost Sales
+#### 📝 Recommendations to Boost Sales
 - Maximize Morning Traffic
 - Improve Off-Peak Perfomance
 - Increase average Transaction Value (add-ons)
-- Minimize on Staff morning Traffic 
+- Minimize on Staff morning Traffic
+  
+##### 🛠️ Tools & Technologies
+- SQL(Databricks)
+- MS Excel
+- PowerBi
+- PowerPoint
+- Miro
