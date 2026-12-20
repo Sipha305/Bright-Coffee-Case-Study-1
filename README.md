@@ -3,13 +3,13 @@ The business has recently appointed a new CEO whose mission is to grow the compa
 
 ## Summary of Findings
 
-1. ☕ Coffee is the largest revenue category, contributing approximately 38.6% of total revenue.
-2. 🫖 Tea is the second-largest category, contributing approximately 28.1%.
-3. 
+- ☕ Coffee is the largest revenue category, contributing approximately 38.6% of total revenue.
+- 🫖 Tea is the second-largest category, contributing approximately 28.1%.
+ 
   ### Time-of-Day Pattern 
-5.  Morning is the strongest sales period, generating approximately 55.6% of revenue.
-6. Hell's Kitchen has the highest revenue among the three stores.
-7. June is the strongest month, while January is the weakest.
+-  Morning is the strongest sales period, generating approximately 55.6% of revenue.
+- Hell's Kitchen has the highest revenue among the three stores.
+- June is the strongest month, while January is the weakest.
    
 #### 📝 Recommendations to Boost Sales
 - Maximize Morning Traffic
